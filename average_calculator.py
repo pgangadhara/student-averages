@@ -44,7 +44,7 @@ try:
         if students:
             topper = max(students, key=students.get)
             print("-" * 20)
-            print(f"\n🥇 Top student is **{topper}** with average **{students[topper]:.2f}**")
+           print(f"\n🎉 CONGRATS! Top student is **{topper}** with average **{students[topper]:.2f}**")
             print("-" * 20)
         
 except ValueError:
